@@ -147,20 +147,36 @@
     }
 
     /* Hero Section */
-    .hero {
-      height: 100vh;
-      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.55)), url('https://placehold.co/1920x1080/2e5a3e/white?text=Luxury+Mountain+Resort+Dehradun') center/cover no-repeat;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      color: white;
-      position: relative;
-    }
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=1600');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+    .hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
     .hero-content {
-      max-width: 850px;
-      padding: 1rem;
-    }
+  position: relative;
+  z-index: 2;
+  background: rgba(0,0,0,0.2);
+  backdrop-filter: blur(2px);
+  padding: 2rem 3rem;
+  border-radius: 20px;
+}
     .hero-title {
       font-size: 4rem;
       font-weight: 700;
@@ -416,17 +432,99 @@
   </div>
 </div>
 
-<!-- Hero -->
+<!-- Hero Section - Fixed Overlap -->
+<style>
+.hero {
+  height: 100vh;
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.65)), 
+                    url('https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=1600');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+.hero-content {
+  max-width: 900px;
+  padding: 2rem;
+  background: rgba(0,0,0,0.25);
+  backdrop-filter: blur(3px);
+  border-radius: 30px;
+  animation: fadeUp 0.8s ease-out;
+  z-index: 2;
+}
+.hero-title {
+  font-size: 3.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+.hero-sub {
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+  font-weight: 400;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+.cta-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn-primary, .btn-secondary {
+  padding: 0.9rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s;
+  display: inline-block;
+}
+.btn-primary {
+  background: var(--gold-accent);
+  color: #1e2a1c;
+}
+.btn-secondary {
+  border: 1.5px solid white;
+  color: white;
+  background: transparent;
+}
+.btn-primary:hover { background: #b38f2c; transform: translateY(-2px);}
+.btn-secondary:hover { background: white; color: #2d5a3f; transform: translateY(-2px);}
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2rem;
+  animation: bounce 2s infinite;
+  cursor: pointer;
+  z-index: 2;
+}
+@media (max-width: 768px) {
+  .hero-title { font-size: 2rem; }
+  .hero-sub { font-size: 1rem; }
+  .hero-content { margin: 1rem; padding: 1.5rem; }
+  .btn-primary, .btn-secondary { padding: 0.7rem 1.3rem; font-size: 0.9rem; }
+}
+</style>
+
 <section id="home" class="hero">
   <div class="hero-content" data-aos="fade-up">
-    <h1 class="hero-title">Luxury Resort & Wellness Escape in Dehradun</h1>
+    <h1 class="hero-title">Luxury Resort & Wellness Escape<br><span style="font-size:0.65em;">in Dehradun</span></h1>
     <p class="hero-sub">Relax, Rejuvenate & Experience Premium Hospitality</p>
     <div class="cta-buttons">
       <a href="#booking" class="btn-primary">Book Your Stay</a>
       <a href="#spa" class="btn-secondary">Explore Spa</a>
     </div>
   </div>
-  <div class="scroll-indicator"><i class="fas fa-chevron-down"></i></div>
+  <div class="scroll-indicator">
+    <i class="fas fa-chevron-down"></i>
+  </div>
 </section>
 
 <!-- About + Stats -->
