@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Crestorio Resort & Spa Dehradun — Luxury Resort & Wellness Escape in Dehradun. Premium stays, Ayurvedic Spa, mountain views and 5-star hospitality. Book your luxury escape today.">
+  <meta name="keywords" content="Luxury Resort in Dehradun, Best Spa in Dehradun, Wellness Resort Dehradun, Resort Booking Dehradun, Premium Spa Resort Uttarakhand, Couple Spa in Dehradun, Mountain View Resort Dehradun">
+  <meta name="author" content="Crestorio Resort & Spa">
+  <meta name="robots" content="index, follow">
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Crestorio Resort & Spa Dehradun | Luxury Wellness Escape">
+  <meta property="og:description" content="Experience the finest resort & spa in Dehradun. Mountain views, premium suites, and holistic wellness.">
+  <meta property="og:image" content="https://placehold.co/1200x630/2d5a3f/white?text=Crestorio+Luxury+Resort">
+  <meta property="og:url" content="https://www.crestoriospa.com">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Crestorio Resort & Spa Dehradun">
+  <meta name="twitter:description" content="Premium mountain resort & spa experiences in Dehradun.">
+  <!-- Schema markup for hotel/spa -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Resort",
+    "name": "Crestorio Resort & Spa Dehradun",
+    "image": "https://placehold.co/1200x630/2d5a3f/white?text=Crestorio+Resort",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dehradun",
+      "addressRegion": "Uttarakhand",
+      "addressCountry": "India"
+    },
+    "telephone": "+919258207100",
+    "priceRange": "₹₹₹₹",
+    "starRating": {
+      "@type": "Rating",
+      "ratingValue": "4.9",
+      "bestRating": "5"
+    },
+    "amenityFeature": [
+      {"@type": "LocationFeatureSpecification", "name": "Luxury Spa"},
+      {"@type": "LocationFeatureSpecification", "name": "Infinity Pool"},
+      {"@type": "LocationFeatureSpecification", "name": "Yoga Pavilion"}
+    ]
+  }
+  </script>
+  <title>Crestorio Resort & Spa Dehradun | Luxury Resort & Wellness Escape</title>
+  <!-- Preconnect & Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Swiper for testimonials carousel -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FEFAF5;
+      color: #2C2A29;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, .logo-text, .nav-links a, .hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+    }
+
+    /* Nature inspired palette: forest green, beige, gold, earthy */
+    :root {
+      --primary-green: #2D5A3F;
+      --gold-accent: #C7A23B;
+      --beige-light: #F9F3E7;
+      --dark-charcoal: #2E2B28;
+      --white: #FFFFFF;
+      --soft-shadow: 0 20px 35px -15px rgba(0,0,0,0.1);
+      --glass-bg: rgba(255, 248, 240, 0.92);
+    }
+
+    /* Sticky navbar glassmorphism */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 250, 245, 0.95);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0.8rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--primary-green);
+      letter-spacing: 1px;
+    }
+    .logo p {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      color: var(--gold-accent);
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.7rem;
+      align-items: center;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #2c2a29;
+      transition: 0.3s;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--gold-accent);
+    }
+    .book-now-btn {
+      background: var(--primary-green);
+      color: white !important;
+      padding: 0.6rem 1.4rem;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .book-now-btn:hover {
+      background: #1f4530;
+      transform: scale(1.02);
+    }
+    .hamburger {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: var(--primary-green);
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.55)), url('https://placehold.co/1920x1080/2e5a3e/white?text=Luxury+Mountain+Resort+Dehradun') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+    .hero-content {
+      max-width: 850px;
+      padding: 1rem;
+    }
+    .hero-title {
+      font-size: 4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+      animation: fadeUp 0.8s ease-out;
+    }
+    .hero-sub {
+      font-size: 1.3rem;
+      margin-bottom: 2rem;
+      font-weight: 400;
+    }
+    .cta-buttons {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+    .btn-primary, .btn-secondary {
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .btn-primary {
+      background: var(--gold-accent);
+      color: #1e2a1c;
+    }
+    .btn-secondary {
+      border: 1.5px solid white;
+      color: white;
+    }
+    .btn-primary:hover { background: #b38f2c; transform: translateY(-2px);}
+    .btn-secondary:hover { background: white; color: #2d5a3f;}
+    .scroll-indicator {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 2rem;
+      animation: bounce 2s infinite;
+      cursor: pointer;
+    }
+
+    /* general sections */
+    section {
+      padding: 90px 5%;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .section-title {
+      font-size: 2.8rem;
+      text-align: center;
+      margin-bottom: 2rem;
+      color: var(--primary-green);
+      font-weight: 600;
+    }
+    .stats-grid, .resort-cards, .spa-grid, .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .stat-card {
+      text-align: center;
+      background: white;
+      padding: 2rem;
+      border-radius: 24px;
+      box-shadow: var(--soft-shadow);
+    }
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--gold-accent);
+    }
+    /* resort card */
+    .resort-card, .spa-card, .team-card {
+      background: white;
+      border-radius: 28px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+    .resort-card:hover, .spa-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 30px 30px rgba(0,0,0,0.1);
+    }
+    .card-img {
+      height: 240px;
+      background-size: cover;
+      background-position: center;
+      transition: 0.5s;
+    }
+    .resort-card:hover .card-img { transform: scale(1.03);}
+    .card-content {
+      padding: 1.5rem;
+    }
+    .price { font-weight: 700; color: var(--primary-green); font-size: 1.2rem;}
+    .amenities { margin: 0.8rem 0; font-size: 0.85rem; color: #6c6a66; }
+    .book-now-small {
+      background: var(--primary-green);
+      color: white;
+      border: none;
+      padding: 0.6rem 1.5rem;
+      border-radius: 40px;
+      cursor: pointer;
+      margin-top: 0.8rem;
+    }
+    /* Gallery Masonry */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.2rem;
+    }
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 24px;
+      cursor: pointer;
+      transition: 0.3s;
+      aspect-ratio: 1 / 0.9;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.3s;
+    }
+    .gallery-item:hover img { transform: scale(1.05);}
+    /* Reviews swiper */
+    .swiper {
+      padding: 2rem 1rem;
+    }
+    .testimonial-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 32px;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .stars { color: #f5b042; margin: 0.5rem 0; }
+    /* Contact & map */
+    .contact-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+    .form-container, .map-container {
+      flex: 1;
+      min-width: 280px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 12px;
+      margin: 0.6rem 0;
+      border: 1px solid #e0d6cc;
+      border-radius: 40px;
+      font-family: inherit;
+    }
+    button {
+      background: var(--primary-green);
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 40px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    footer {
+      background: #1f2f24;
+      color: #ddd9d2;
+      padding: 3rem 5%;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+      gap: 2rem;
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #25D366;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: white;
+      z-index: 99;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .scroll-top {
+      position: fixed;
+      bottom: 100px;
+      right: 30px;
+      background: var(--gold-accent);
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      cursor: pointer;
+      z-index: 99;
+    }
+    @keyframes fadeUp { from { opacity:0; transform: translateY(40px);} to{opacity:1; transform:translateY(0);} }
+    @keyframes bounce { 0%,100%{transform:translateY(0);} 50%{transform:translateY(10px);} }
+    @media (max-width: 1024px) {
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      .nav-links.active {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: rgba(255,252,245,0.98);
+        backdrop-filter: blur(8px);
+        padding: 2rem;
+        gap: 1.5rem;
+        align-items: center;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      }
+      .hero-title { font-size: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Sticky Navbar -->
+<div class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <h1>Crestorio</h1>
+      <p>RESORT & SPA</p>
+    </div>
+    <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#spa">Spa</a>
+      <a href="#resorts">Resorts</a>
+      <a href="#wellness">Wellness</a>
+      <a href="#about">About Us</a>
+      <a href="#staff">Staff & Management</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#booking" class="book-now-btn">Book Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="hero-content" data-aos="fade-up">
+    <h1 class="hero-title">Luxury Resort & Wellness Escape in Dehradun</h1>
+    <p class="hero-sub">Relax, Rejuvenate & Experience Premium Hospitality</p>
+    <div class="cta-buttons">
+      <a href="#booking" class="btn-primary">Book Your Stay</a>
+      <a href="#spa" class="btn-secondary">Explore Spa</a>
+    </div>
+  </div>
+  <div class="scroll-indicator"><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- About + Stats -->
+<section id="about" data-aos="fade-up">
+  <h2 class="section-title">Ethereal Luxury Meets Himalayan Tranquility</h2>
+  <div style="max-width: 900px; margin: 0 auto 3rem; text-align: center; font-size: 1.1rem;">
+    <p>Crestorio Resort & Spa is Dehradun’s premier sanctuary for holistic rejuvenation. Nestled amidst sal forests with panoramic mountain views, we offer bespoke hospitality, Ayurvedic healing, and world-class amenities. Every detail whispers nature & elegance.</p>
+    <p style="margin-top: 1rem;"><strong>Why choose us?</strong> Award-winning spa, organic farm-to-table dining, private butler service, and infinity pool overlooking the Doon Valley.</p>
+  </div>
+  <div class="stats-grid">
+    <div class="stat-card"><div class="stat-number" data-count="5200">0</div><p>Happy Visitors</p></div>
+    <div class="stat-card"><div class="stat-number" data-count="48">0</div><p>Luxury Rooms</p></div>
+    <div class="stat-card"><div class="stat-number" data-count="32">0</div><p>Spa Therapies</p></div>
+    <div class="stat-card"><div class="stat-number" data-count="12">0</div><p>Years of Service</p></div>
+  </div>
+</section>
+
+<!-- Resorts Section -->
+<section id="resorts">
+  <h2 class="section-title">Premium Stays & Suites</h2>
+  <div class="resort-cards">
+    <div class="resort-card" data-aos="zoom-in"><div class="card-img" style="background-image: url('https://placehold.co/600x400/d9c7a7/white?text=Deluxe+Room');"></div><div class="card-content"><h3>Deluxe Rooms</h3><div class="price">₹9,999 / night</div><div class="amenities">🌿 Mountain View • King Bed • Mini Bar</div><div class="availability">✅ Available</div><button class="book-now-small book-trigger">Book Now</button></div></div>
+    <div class="resort-card" data-aos="zoom-in" data-aos-delay="100"><div class="card-img" style="background-image: url('https://placehold.co/600x400/c7b28b/white?text=Premium+Suite');"></div><div class="card-content"><h3>Premium Suites</h3><div class="price">₹15,999 / night</div><div class="amenities">✨ Private Balcony • Jacuzzi • 24/7 Butler</div><div class="availability">✅ Limited</div><button class="book-now-small book-trigger">Book Now</button></div></div>
+    <div class="resort-card" data-aos="zoom-in" data-aos-delay="200"><div class="card-img" style="background-image: url('https://placehold.co/600x400/b59d6e/white?text=Family+Villa');"></div><div class="card-content"><h3>Family Villas</h3><div class="price">₹24,999 / night</div><div class="amenities">🏡 Private Garden • Living Area • Plunge Pool</div><div class="availability">✅ Available</div><button class="book-now-small book-trigger">Book Now</button></div></div>
+    <div class="resort-card" data-aos="zoom-in" data-aos-delay="300"><div class="card-img" style="background-image: url('https://placehold.co/600x400/8aa87d/white?text=Mountain+View');"></div><div class="card-content"><h3>Mountain View Rooms</h3><div class="price">₹12,999 / night</div><div class="amenities">⛰️ Panoramic Himalayas • Heated Floor</div><div class="availability">✅ Available</div><button class="book-now-small book-trigger">Book Now</button></div></div>
+  </div>
+</section>
+
+<!-- Spa & Wellness -->
+<section id="spa">
+  <h2 class="section-title">Sacred Spa & Wellness Journeys</h2>
+  <div class="spa-grid">
+    <div class="spa-card"><div class="card-img" style="background-image: url('https://placehold.co/600x400/a9825c/white?text=Ayurveda');"></div><div class="card-content"><h3>Ayurvedic Therapy</h3><p>Authentic Panchakarma & Abhyanga massages</p><i class="fas fa-leaf"></i> ₹4,500/session</div></div>
+    <div class="spa-card"><div class="card-img" style="background-image: url('https://placehold.co/600x400/bfa27b/white?text=Aroma');"></div><div class="card-content"><h3>Aroma Therapy</h3><p>Essential oils, deep relaxation</p><i class="fas fa-spa"></i> ₹3,800/session</div></div>
+    <div class="spa-card"><div class="card-img" style="background-image: url('https://placehold.co/600x400/d8ba8c/white?text=Massage');"></div><div class="card-content"><h3>Full Body Massage</h3><p>Swedish & deep tissue</p><i class="fas fa-hand-holding-heart"></i> ₹3,200</div></div>
+    <div class="spa-card"><div class="card-img" style="background-image: url('https://placehold.co/600x400/e1cb9b/white?text=Yoga');"></div><div class="card-content"><h3>Meditation & Yoga</h3><p>Daily sunrise Hatha & Pranayama</p><i class="fas fa-om"></i> Complimentary for guests</div></div>
+  </div>
+  <div style="text-align:center; margin-top:2rem;"><a href="#booking" class="btn-primary">Book a Spa Therapy →</a></div>
+</section>
+
+<!-- Staff & Management -->
+<section id="staff">
+  <h2 class="section-title">Our Visionaries & Caretakers</h2>
+  <div class="team-grid">
+    <div class="team-card"><div class="card-img" style="background-image: url('https://placehold.co/400x400/decba4/white?text=Mr.+Aryan+Mehta'); border-radius: 50%; width:150px; height:150px; margin:1.5rem auto 0; background-size:cover;"></div><div class="card-content"><h3>Mr. Aryan Mehta</h3><p>Resort Manager</p><small>15+ years luxury hospitality</small><br><i class="fab fa-linkedin"></i> <i class="fab fa-instagram"></i></div></div>
+    <div class="team-card"><div class="card-img" style="background-image: url('https://placehold.co/400x400/e3ceab/white?text=Dr.+Anjali+Nair'); width:150px; height:150px; border-radius:50%; margin:1.5rem auto 0;"></div><div class="card-content"><h3>Dr. Anjali Nair</h3><p>Wellness Expert / Ayurveda</p><small>PhD in Holistic Healing</small></div></div>
+    <div class="team-card"><div class="card-img" style="background-image: url('https://placehold.co/400x400/cbbf91/white?text=Yogini+Sunita'); width:150px; height:150px; border-radius:50%; margin:1.5rem auto 0;"></div><div class="card-content"><h3>Yogini Sunita Rawat</h3><p>Lead Yoga Therapist</p><small>Certified Himalayan Yoga</small></div></div>
+    <div class="team-card"><div class="card-img" style="background-image: url('https://placehold.co/400x400/b7a374/white?text=Spa+Team'); width:150px; height:150px; border-radius:50%; margin:1.5rem auto 0;"></div><div class="card-content"><h3>Team of Therapists</h3><p>12 certified spa therapists</p><small>International standards</small></div></div>
+  </div>
+</section>
+
+<!-- Reviews Carousel -->
+<section id="reviews">
+  <h2 class="section-title">Guest Whispers of Bliss</h2>
+  <div class="swiper testimonial-swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><div class="testimonial-card"><i class="fas fa-quote-left" style="color:gold;"></i><p>"Best spa in Dehradun! The mountain view suite was breathtaking."</p><div class="stars">★★★★★</div><h4>- Rhea Sharma</h4></div></div>
+      <div class="swiper-slide"><div class="testimonial-card"><p>"Authentic Ayurveda and premium hospitality — Crestorio is pure magic."</p><div class="stars">★★★★★</div><h4>- Karan Verma</h4></div></div>
+      <div class="swiper-slide"><div class="testimonial-card"><p>"Couple spa package was dreamy. We'll return every year."</p><div class="stars">★★★★★</div><h4>- Neha & Akash</h4></div></div>
+      <div class="swiper-slide"><div class="testimonial-card"><p>"Luxury redefined. Food, service, views — 5 stars."</p><div class="stars">★★★★★</div><h4>- Ishita Joshi</h4></div></div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+  <div style="text-align:center;">⭐ 4.9/5 · Trusted by 2,500+ guests across India & World</div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery">
+  <h2 class="section-title">Visual Poetry</h2>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="https://placehold.co/600x500/435d38/white?text=Infinity+Pool" alt="Infinity pool"></div>
+    <div class="gallery-item"><img src="https://placehold.co/600x500/bc9b5c/white?text=Spa+Sanctuary" alt="Spa"></div>
+    <div class="gallery-item"><img src="https://placehold.co/600x500/9b7b48/white?text=Mountain+Vista" alt="Mountain view"></div>
+    <div class="gallery-item"><img src="https://placehold.co/600x500/dbc296/white?text=Fine+Dining" alt="Dining"></div>
+  </div>
+</section>
+
+<!-- Booking Section + Razorpay placeholder -->
+<section id="booking">
+  <h2 class="section-title">Reserve Your Himalayan Haven</h2>
+  <div class="contact-flex">
+    <div class="form-container">
+      <form id="bookingForm">
+        <input type="date" id="checkin" required placeholder="Check-in"> <input type="date" id="checkout" required>
+        <select id="guests"><option>1 Guest</option><option>2 Guests</option><option>4 Guests</option></select>
+        <select id="roomSelect"><option>Deluxe Room</option><option>Premium Suite</option><option>Family Villa</option></select>
+        <select id="spaOption"><option>None</option><option>Ayurvedic Therapy (+₹4500)</option><option>Aroma Therapy (+₹3800)</option></select>
+        <input type="text" id="guestName" placeholder="Full Name" required> <input type="email" id="guestEmail" placeholder="Email"> <input type="tel" id="guestPhone" placeholder="Phone">
+        <button type="button" id="razorpayBtn" style="background: #c7a23b;">Proceed to Payment (Razorpay)</button>
+        <div id="paymentStatus" style="margin-top: 10px;"></div>
+      </form>
+    </div>
+    <div class="map-container">
+      <h3>📍 Dehradun, India</h3>
+      <iframe width="100%" height="250" style="border:0; border-radius: 28px;" loading="lazy" src="https://maps.google.com/maps?q=Dehradun%2C%20Uttarakhand&t=&z=12&ie=UTF8&iwloc=&output=embed"></iframe>
+      <p><i class="fas fa-phone-alt"></i> +91 9258207100</p>
+      <p><i class="far fa-clock"></i> Open 24/7 · Concierge available</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact & Footer -->
+<section id="contact">
+  <h2 class="section-title">Connect With Serenity</h2>
+  <div style="text-align:center; margin-bottom:2rem;"><p><strong>Call us:</strong> 9258207100 | <strong>WhatsApp:</strong> +91 9258207100</p></div>
+  <form id="inquiryForm" style="max-width:600px; margin:auto;"><input type="text" placeholder="Your Name"><input type="email" placeholder="Email"><textarea rows="3" placeholder="Your message"></textarea><button type="submit">Send Inquiry</button></form>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div><h3>Crestorio Resort & Spa</h3><p>Luxury rooted in nature, Dehradun's finest wellness destination.</p></div>
+    <div><h4>Quick Links</h4><a href="#" style="color:#ddd;">Home</a> | <a href="#spa" style="color:#ddd;">Spa</a> | <a href="#gallery" style="color:#ddd;">Gallery</a></div>
+    <div><h4>Subscribe</h4><input placeholder="Your email"><button>→</button></div>
+    <div><i class="fab fa-facebook"></i> <i class="fab fa-instagram"></i> <i class="fab fa-youtube"></i> <p>© 2025 Crestorio | Privacy | Terms</p></div>
+  </div>
+</footer>
+
+<div class="whatsapp-float"><a href="https://wa.me/919258207100" target="_blank" style="color:white;"><i class="fab fa-whatsapp"></i></a></div>
+<div class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+  AOS.init({ duration: 800, once: true });
+  // mobile nav
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+  document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('active')));
+
+  // animated counter
+  const counters = document.querySelectorAll('.stat-number');
+  const startCount = () => {
+    counters.forEach(counter => {
+      const updateCount = () => {
+        const target = +counter.getAttribute('data-count');
+        let current = +counter.innerText;
+        let inc = target / 70;
+        if (current < target) { counter.innerText = Math.ceil(current + inc); setTimeout(updateCount, 20); }
+        else counter.innerText = target;
+      };
+      updateCount();
+    });
+  };
+  window.addEventListener('scroll', function checkCounter() {
+    const aboutPos = document.getElementById('about').getBoundingClientRect().top;
+    if (aboutPos < window.innerHeight - 100) { startCount(); window.removeEventListener('scroll', checkCounter); }
+  });
+
+  // Razorpay integration simulation (production ready placeholder)
+  const rzpBtn = document.getElementById('razorpayBtn');
+  rzpBtn.addEventListener('click', function() {
+    const options = {
+      key: "rzp_test_placeholder_key", // replace with live key
+      amount: 5000 * 100, // ₹5000 advance
+      currency: "INR",
+      name: "Crestorio Resort & Spa",
+      description: "Booking Amount",
+      handler: function(response) { document.getElementById('paymentStatus').innerHTML = `<p style="color:green;">✅ Payment success! Booking confirmed. ID: ${response.razorpay_payment_id}</p>`; },
+      prefill: { name: document.getElementById('guestName')?.value || "Guest", contact: document.getElementById('guestPhone')?.value || "9258207100" },
+      theme: { color: "#2D5A3F" }
+    };
+    const rzp = new Razorpay(options);
+    rzp.open();
+  });
+  // floating book trigger
+  document.querySelectorAll('.book-trigger').forEach(btn => btn.addEventListener('click', () => document.getElementById('booking').scrollIntoView({behavior:'smooth'})));
+  // scroll top
+  document.getElementById('scrollTop').addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+  // swiper init
+  new Swiper('.testimonial-swiper', { loop: true, autoplay: { delay: 4000 }, pagination: { el: '.swiper-pagination', clickable: true }, slidesPerView: 1, breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } } });
+  // simple inquiry alert
+  document.getElementById('inquiryForm')?.addEventListener('submit', (e) => { e.preventDefault(); alert('Thank you! Our team will contact you soon.'); });
+</script>
+</body>
+</html>
